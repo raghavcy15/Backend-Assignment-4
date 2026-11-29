@@ -10,6 +10,8 @@ A secure, real-time backend application built to demonstrates core backend secur
 - **Secure Notes API:** Full CRUD operations ensuring users can only access their own notes.
 - **Real-Time Chat:** Bidirectional communication powered by `Socket.IO`.
 - **Event-Driven Architecture:** Custom `Node.js EventEmitter` for decoupled audit logging.
+- ![Uploading image.png…]()
+
 
 ## 🛠️ Tech Stack
 
